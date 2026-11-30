@@ -1,25 +1,47 @@
 ---
-# https://vitepress.dev/reference/default-theme-home-page
-layout: home
-
-hero:
-  name: "Léo Bacquart - Hardware & Dev Audio"
-  text: "Électronique audio, prototypage/assemblage matériel et développement logiciel/embarqué"
-  tagline: My great project tagline
-  actions:
-    - theme: brand
-      text: Markdown Examples
-      link: /markdown-examples
-    - theme: alt
-      text: API Examples
-      link: /api-examples
-
-features:
-  - title: Feature A
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
-  - title: Feature B
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
-  - title: Feature C
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
+layout: doc
+aside: true
 ---
 
+# Léo Bacquart
+Développeur Logiciel • Transition vers l'Électronique & le Matériel Audio
+
+::: info Disponibilité & Contact
+**Localisation :** Paris / Île-de-France  
+**Disponibilité :** Immédiate et à Temps Plein — CDI, CDD, avec possibilité de stage d'immersion préalable (**PMSMP** de 1 à 4 semaines via France Travail) en vue d'un recrutement  
+**CV (PDF) :** <a href="/CV_Leo_Bacquart.pdf" target="_blank" rel="noopener">Télécharger mon CV</a>  
+**Email :** [leo@bacqu.art](mailto:leo@bacqu.art) • **GitHub :** [github.com/leo-bacquart](https://github.com/leo-bacquart)
+:::
+
+Profil de développeur logiciel avec **2,5 ans d'expérience en production**, formé au **développement web full-stack (HETIC)** ainsi qu'au langage **C bas niveau (École 42)**, et utilisateur quotidien de **Linux**. Passionné par les instruments électroniques, je recherche aujourd'hui un **poste junior en CDI/CDD** — éventuellement précédé d'une **immersion (PMSMP)** — pour apprendre les métiers du matériel musical aux côtés d'une équipe (assemblage, tests, support technique ou développement logiciel/embarqué) en m'appuyant sur mes compétences en code et mes premiers montages DIY (**Ambika**, **Lily58**).
+
+## Bases actuelles & Compétences transférables {#competences}
+
+- **Premiers pas en atelier & électronique :** Assemblage *through-hole* sur projets personnels, dessoudage, respect des précautions ESD, lecture de schémas et nomenclatures (BOM), tests de continuité et de tension au multimètre.
+- **Développement logiciel (acquis en production et à 42) :** Langage **C** (gestion mémoire, pointeurs, algorithmique), **C#**, développement web full-stack, Git, notions en **C++**.
+- **Environnement Linux & MIDI :** Usage quotidien de **Linux** (CLI, scripting Bash), configuration de firmwares claviers **QMK** en C, mise en place de couches **USB MIDI** *class-compliant*.
+
+## Parcours Professionnel
+
+* **Développeur Web Fullstack - Freelance** *Juin 2026 - Nov. 2026 (6 mois)*  
+   - Design, conception, débogage et mise en production d'applications Web en autonomie complète.
+   - Relation client directe et respect strict des conditions et délais.
+   - Clôture de l'activité en cours dans le cadre d'une transition à 100% vers l'électronique et le développement audio/embarqué.
+
+* **Développeur Web Fullstack/Software - Maya Consulting** *Sept. 2023 - Juil. 2025 (2 ans)*  
+   - Développement Web Fullstack, intégration et maintenance d'un portail web lié à une application de GED (M-Files).
+   - Développement (en C#) d'applications VAF (*Vault Application Framework*) pour la communication et l'automatisation du logiciel M-Files.
+
+## Formation
+
+* **Cursus développement C & Environnement UNIX - 42 Paris** *Août 2025 - Juin 2026*  
+  Validation de la Piscine et début du tronc commun : algorithmique, gestion mémoire en C, environnement CLI Linux, autonomie et peer-learning.
+
+* **Formation développeur Web (en alternance), Niveau Bac+3 - HETIC (Montreuil)** *2022 - 2025*  
+  Architecture et développement web fullstack, conception de bases de données SQL/NoSQL, API Rest, Versioning Git et gestion de projet en méthode AGILE.
+ 
+## Contact
+
+Disponible pour échanger autour d'un poste en atelier, prototypage, support technique ou développement logiciel/embarqué (ou pour démarrer par un stage d'immersion **PMSMP** de 1 à 4 semaines).
+
+* **Email :** [leo@bacqu.art](mailto:leo@bacqu.art)

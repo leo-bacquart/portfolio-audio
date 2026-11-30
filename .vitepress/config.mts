@@ -2,27 +2,42 @@ import { defineConfig } from 'vitepress'
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
-  title: "Léo Bacquart - Hardware & Dev Audio",
+  lang: 'fr-FR',
+  title: "Léo Bacquart",
   description: "Électronique audio, prototypage/assemblage matériel et développement logiciel/embarqué",
+  cleanUrls: true,
   themeConfig: {
-    // https://vitepress.dev/reference/default-theme-config
+    outline: {
+      level: [2, 3],
+      label: 'Sommaire'
+    },
     nav: [
-      { text: 'Home', link: '/' },
-      { text: 'Examples', link: '/markdown-examples' }
+      { text: 'CV (PDF)', link: '/CV_Leo_Bacquart.pdf', target: '_blank' }
     ],
 
     sidebar: [
       {
-        text: 'Examples',
+        text: 'Profil',
         items: [
-          { text: 'Markdown Examples', link: '/markdown-examples' },
-          { text: 'Runtime API Examples', link: '/api-examples' }
+          { text: 'Présentation / Compétences', link: '/' },
+        ]
+      },
+      {
+        text: 'Projets Hardware & Audio',
+        items: [
+          { text: 'Synthé Ambika', link: '/ambika' },
+          { text: 'Clavier Lily58', link: '/lily58' }
         ]
       }
     ],
 
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/vuejs/vitepress' }
-    ]
+      { icon: 'github', link: 'https://github.com/leo-bacquart' }
+    ],
+
+    docFooter: {
+      prev: 'Page précédente',
+      next: 'Page suivante'
+    }
   }
 })
