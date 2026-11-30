@@ -5,6 +5,7 @@ export default defineConfig({
   lang: 'fr-FR',
   title: "Léo Bacquart",
   description: "Électronique audio, prototypage/assemblage matériel et développement logiciel/embarqué",
+  base: '/',
   cleanUrls: true,
   themeConfig: {
     outline: {
