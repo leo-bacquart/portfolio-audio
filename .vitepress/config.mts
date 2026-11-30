@@ -33,7 +33,7 @@ export default defineConfig({
     ],
 
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/leo-bacquart' }
+      { icon: 'github', link: 'https://github.com/leo-bacquart/portfolio-audio' }
     ],
 
     docFooter: {
