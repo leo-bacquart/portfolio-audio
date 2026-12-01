@@ -110,7 +110,7 @@
   link-text: "bacqu.art/ambika",
   link-url: "https://bacqu.art/ambika",
   (
-    [Assemblage traversant (*through-hole*) des cartes voix analogiques (*Polivoks*, *SVF*, *4P*), sourcing des composants (BOM) et contrôle de continuité/alimentation au multimètre.],
+    [Assemblage traversant (*through-hole*) des cartes voix à filtres analogiques (*Polivoks*, *SVF*, *4P*), sourcing des composants (BOM) et contrôle de continuité/alimentation au multimètre.],
     [Mise en place d'une validation matérielle par carte de référence (*Golden Sample* *SMR-4*) et préparation d'évolutions logicielles en *C++ AVR*.],
   )
 )

@@ -4,8 +4,7 @@ aside: true
 ---
 
 # Léo Bacquart
-Électronique audio : atelier & développement embarqué
-> Développeur · 2,5 ans d'expérience logicielle · Soudure traversante, lecture de schémas, Linux
+Développeur Logiciel • Transition vers l'Électronique & le Matériel Audio
 
 ::: info Disponibilité & Contact
 **Localisation :** Paris / Île-de-France  
@@ -24,7 +23,7 @@ Profil de développeur logiciel avec **2,5 ans d'expérience en production**, fo
 <a class="projet-card" href="/ambika">
   <img src="/img/ambika-polivoks-front.webp" alt="Carte voix analogique Polivoks assemblée — Mutable Instruments Ambika" />
   <strong>Synthétiseur Hybride 6 Voix — Mutable Instruments Ambika</strong>
-  <span>Assemblage <em>through-hole</em> des cartes voix analogiques, sourcing BOM, validation par carte de référence (<em>Golden Sample</em>).</span>
+  <span>Assemblage <em>through-hole</em> des cartes voix à filtres analogiques, sourcing BOM, validation par carte de référence (<em>Golden Sample</em>).</span>
   <span class="projet-statut">En cours — mise sous tension prévue en décembre 2026</span>
 </a>
 
@@ -55,11 +54,10 @@ Profil de développeur logiciel avec **2,5 ans d'expérience en production**, fo
 ## Parcours Professionnel
 
 * **Développeur Web Fullstack - Freelance** *Juin 2026 - Nov. 2026 (6 mois)*  
-   - Design, conception, débogage et mise en production d'applications Web en autonomie complète.
-   - Relation client directe et respect strict des conditions et délais.
-   - Clôture de l'activité en cours dans le cadre d'une transition à 100 % vers l'électronique et le développement audio/embarqué.
+   - Réalisation de sites vitrine pour musiciens, restaurateurs : *AstroJS*, de la maquette à la mise en production et la maintenance.
+   - Gestion autonome de projets clients : cahier des charges, estimation, délais tenus, support après livraison.
 
-* **Développeur Web Fullstack/Software - Maya Consulting** *Sept. 2023 - Juil. 2025 (2 ans)*  
+* **Développeur Web Fullstack/Software (en alternance) - Maya Consulting** *Sept. 2023 - Juil. 2025 (2 ans)*  
    - Développement Web Fullstack, intégration et maintenance d'un portail web lié à une application de GED (M-Files).
    - Développement (en C#) d'applications VAF (*Vault Application Framework*) pour la communication et l'automatisation du logiciel M-Files.
 
