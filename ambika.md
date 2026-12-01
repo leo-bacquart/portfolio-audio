@@ -6,10 +6,10 @@ aside: true
 # Synthétiseur Hybride 6 Voix — Mutable Instruments Ambika
 
 ::: tip Statut : Assemblage des cartes voix & préparation banc de test — mise sous tension prévue en décembre 2026
-Architecture distribuée 6 voix polyphoniques / multitimbrales : carte mère numérique + cartes voix analogiques indépendantes (**Polivoks**, **SVF**, **4P**, **SMR-4**).
+Architecture distribuée 6 voix polyphoniques / multitimbrales : carte mère numérique + cartes voix hybrides indépendantes (**Polivoks**, **SVF**, **4P**, **SMR-4**).
 :::
 
-![Carte voix analogique Polivoks assemblée — Mutable Instruments Ambika](/img/ambika-polivoks-front.webp)
+![Carte voix Polivoks assemblée — Mutable Instruments Ambika](/img/ambika-polivoks-front.webp)
 
 ## Réalisations Techniques & Méthodologie
 
