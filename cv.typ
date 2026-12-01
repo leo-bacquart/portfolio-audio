@@ -88,7 +88,7 @@
   radius: 2pt,
 )[
   #text(size: 8.4pt)[
-    *Disponibilité :* Immédiate et à temps plein — Poste junior (CDI / CDD), avec possibilité d'immersion préalable (*PMSMP* de 1 à 4 semaines via France Travail) en vue d'un recrutement.
+    *Disponibilité :* Immédiate et à temps plein — Poste junior (CDI / CDD), avec possibilité d'immersion préalable (*PMSMP* de 1 à 4 semaines via France Travail, sans rémunération à la charge de l'entreprise) en vue d'un recrutement.
   ]
 ]
 
@@ -106,16 +106,18 @@
 
 #entry(
   "Synthétiseur Hybride 6 Voix — Mutable Instruments Ambika",
+  date: "En cours (déc. 2026)",
   link-text: "bacqu.art/ambika",
   link-url: "https://bacqu.art/ambika",
   (
-    [Assemblage traversant (*through-hole*) de la carte mère et des cartes voix analogiques (*Polivoks*, *SVF*, *4P*), sourcing des composants (BOM) et contrôle de continuité/alimentation au multimètre.],
+    [Assemblage traversant (*through-hole*) des cartes voix analogiques (*Polivoks*, *SVF*, *4P*), sourcing des composants (BOM) et contrôle de continuité/alimentation au multimètre.],
     [Mise en place d'une validation matérielle par carte de référence (*Golden Sample* *SMR-4*) et préparation d'évolutions logicielles en *C++ AVR*.],
   )
 )
 
 #entry(
   "Clavier Split Programmable — Lily58",
+  date: "Opérationnel",
   link-text: "bacqu.art/lily58",
   link-url: "https://bacqu.art/lily58",
   (
@@ -134,7 +136,9 @@
   #v(1pt)
   • *Développement Logiciel :* Langage *C* (gestion mémoire, pointeurs, algorithmique), *C\#*, développement web full-stack, Git, notions en *C++*. \
   #v(1pt)
-  • *Environnement Linux & MIDI :* Usage quotidien de *Linux* (CLI, scripting Bash), firmware *QMK*, protocole *USB MIDI* *class-compliant*.
+  • *Environnement Linux & MIDI :* Usage quotidien de *Linux* (CLI, scripting Bash), firmware *QMK*, protocole *USB MIDI* *class-compliant*. \
+  #v(1pt)
+  • *Langues :* Français (natif), Anglais (excellent à l'écrit, très bon à l'oral).
 ]
 
 // ============================================================================
@@ -148,12 +152,12 @@
   date: "Juin 2026 – Nov. 2026 (6 mois)",
   (
     [Design, conception, débogage et mise en production d'applications web en autonomie complète ; relation client directe et respect strict des délais.],
-    [*Clôture de l'activité en cours dans le cadre d'une transition à 100 % vers l'électronique et le développement logiciel/embarqué.*],
+    [*Clôture de l'activité en cours dans le cadre d'une transition à 100 % vers l'électronique et le développement audio/embarqué.*],
   )
 )
 
 #entry(
-  "Développeur Web Fullstack / Software",
+  "Développeur Web Fullstack / Software (en alternance)",
   subtitle: "Maya Consulting",
   date: "Sept. 2023 – Juil. 2025 (2 ans)",
   (
