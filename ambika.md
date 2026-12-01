@@ -26,12 +26,12 @@ Architecture distribuée 6 voix polyphoniques / multitimbrales : carte mère num
 2. Finalisation de la pose des composants manquants et des connecteurs empilables (*stackable headers*) sur les cartes voix.
 3. Calibration analogique des trimmers par comparaison avec la carte de référence et test multitimbral.
 
-## Roadmap évolutive (Firmware & Écosystème logiciel)
+## Perspectives (Firmware & Écosystème logiciel)
 
 Pistes que je compte explorer une fois le matériel validé, comme terrain d'apprentissage du C++ embarqué et de l'audio :
 
 1. Firmware custom embarqué (**C++ AVR**)
    - **Support *MPE* natif :** Refonte du dispatcher MIDI, en prenant en compte les limitations du hardware existant	 
-   - **Nouveaux oscillateurs DSP :** Développement d'algorithmes de synthèse temps réel (formes d'ondes *PolyBLEP*, *wavefolding*) optimisés.
+   - **Nouveaux oscillateurs :** Algorithmes de synthèse temps réel (formes d'ondes à aliasing réduit, wavefolding), dans les limites de calcul de l'`ATmega328p`.
 2. Utilitaire **CLAP/VST3** (**C++ JUCE**)
-   - Développement d'une interface de contrôle bidirectionnelle via **MIDI SysEx** permettant le pilotage des paramètres en temps réel, et gestion de la banque de patchs depuis un DAW.
+   - Développement d'une interface de contrôle bidirectionnelle permettant le pilotage des paramètres en temps réel, et gestion de la banque de patchs depuis un DAW via MIDI (CC/NRPN, SysEx).
