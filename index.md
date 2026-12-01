@@ -4,7 +4,8 @@ aside: true
 ---
 
 # Léo Bacquart
-Développeur Logiciel • Transition vers l'Électronique & le Matériel Audio
+## Électronique audio : atelier & développement embarqué
+Développeur · 2,5 ans d'expérience logicielle · Soudure traversante, lecture de schémas, Linux
 
 ::: info Disponibilité & Contact
 **Localisation :** Paris / Île-de-France  

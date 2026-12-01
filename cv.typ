@@ -147,12 +147,14 @@
 #section("Parcours Professionnel")
 
 #entry(
-  "Développeur Web Fullstack",
-  subtitle: "Freelance",
-  date: "Juin 2026 – Nov. 2026 (6 mois)",
+  "Développeur Web Full-stack",
+  subtitle: "Freelance (activité clôturée)",
+  date: "Juin 2026 – Nov. 2026",
+  link-text: "Exemple de réalisation",
+  link-url: "https://junebrokate.com",
   (
-    [Design, conception, débogage et mise en production d'applications web en autonomie complète ; relation client directe et respect strict des délais.],
-    [*Clôture de l'activité en cours dans le cadre d'une transition à 100 % vers l'électronique et le développement audio/embarqué.*],
+    [Réalisation de sites vitrine pour musiciens, restaurateurs : *AstroJS*, de la maquette à la mise en production et la maintenance.],
+    [Gestion autonome de projets clients : cahier des charges, estimation, délais tenus, support après livraison.],
   )
 )
 
