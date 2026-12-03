@@ -66,7 +66,7 @@
   [
     #text(size: 17.5pt, weight: "bold", fill: rgb("#111827"))[Léo Bacquart] \
     #v(1pt)
-    #text(size: 9.4pt, weight: "semibold", fill: accent)[Développeur Logiciel • Transition vers l'Électronique & le Matériel Audio]
+    #text(size: 9.4pt, weight: "semibold", fill: accent)[Développeur Logiciel • Audio & Électronique]
   ],
   [
     #text(size: 8.4pt, fill: muted)[
@@ -96,7 +96,7 @@
 
 // Accroche
 #text(size: 8.6pt)[
-  Profil de développeur logiciel avec *2,5 ans d'expérience en production*, formé au *développement web full-stack (HETIC)* ainsi qu'au langage *C bas niveau (École 42)*, et utilisateur quotidien de *Linux*. Passionné par les instruments électroniques, je recherche aujourd'hui un *poste junior en CDI/CDD* — éventuellement précédé d'une *immersion (PMSMP)* en vue d'une embauche — pour apprendre les métiers du matériel musical aux côtés d'une équipe (assemblage, tests, support technique ou développement logiciel/embarqué) en m'appuyant sur mes compétences en code et mes premiers montages DIY.
+  Profil de développeur logiciel avec *2,5 ans d'expérience en production*, formé au *développement web full-stack (HETIC)* ainsi qu'au langage *C bas niveau (École 42)*, et utilisateur quotidien de *Linux*. Passionné par les instruments électroniques, je recherche aujourd'hui un *poste en CDI/CDD* — éventuellement précédé d'une *immersion (PMSMP)* en vue d'une embauche — en développement logiciel ou dans le matériel musical, pour progresser aux côtés d'une équipe (développement logiciel/embarqué, tests, assemblage ou support technique) en m'appuyant sur mes compétences en code et mes premiers montages DIY.
 ]
 
 // ============================================================================
@@ -110,7 +110,7 @@
   link-text: "bacqu.art/ambika",
   link-url: "https://bacqu.art/ambika",
   (
-    [Assemblage traversant (*through-hole*) des cartes voix à filtres analogiques (*Polivoks*, *SVF*, *4P*), sourcing des composants (BOM) et contrôle de continuité/alimentation au multimètre.],
+    [Assemblage traversant (*through-hole*) de 5 cartes voix à filtres analogiques (*Polivoks*, *SVF*, *4P*), sourcing des composants (BOM) et contrôle de continuité/alimentation au multimètre avant mise sous tension.],
     [Mise en place d'une validation matérielle par carte de référence (*Golden Sample* *SMR-4*) et préparation d'évolutions logicielles en *C++ AVR*.],
   )
 )

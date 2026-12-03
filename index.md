@@ -4,7 +4,7 @@ aside: true
 ---
 
 # Léo Bacquart
-Développeur Logiciel • Transition vers l'Électronique & le Matériel Audio
+Développeur Logiciel • Audio & Électronique
 
 ::: info Disponibilité & Contact
 **Localisation :** Paris / Île-de-France  
@@ -14,17 +14,17 @@ Développeur Logiciel • Transition vers l'Électronique & le Matériel Audio
 **Langues :** Français (natif) • Anglais (excellent à l'écrit, très bon à l'oral)
 :::
 
-Profil de développeur logiciel avec **2,5 ans d'expérience en production**, formé au **développement web full-stack (HETIC)** ainsi qu'au langage **C bas niveau (École 42)**, et utilisateur quotidien de **Linux**. Passionné par les instruments électroniques, je recherche aujourd'hui un **poste junior en CDI/CDD** — éventuellement précédé d'une **immersion (PMSMP)** — pour apprendre les métiers du matériel musical aux côtés d'une équipe (assemblage, tests, support technique ou développement logiciel/embarqué) en m'appuyant sur mes compétences en code et mes premiers montages DIY ([**Ambika**](/ambika), [**Lily58**](/lily58)).
+Profil de développeur logiciel avec **2,5 ans d'expérience en production**, formé au **développement web full-stack (HETIC)** ainsi qu'au langage **C bas niveau (École 42)**, et utilisateur quotidien de **Linux**. Passionné par les instruments électroniques, je recherche aujourd'hui un **poste en CDI/CDD** — éventuellement précédé d'une **immersion (PMSMP)** — en développement logiciel ou dans le matériel musical, pour progresser aux côtés d'une équipe (développement logiciel/embarqué, tests, assemblage ou support technique) en m'appuyant sur mes compétences en code et mes premiers montages DIY ([**Ambika**](/ambika), [**Lily58**](/lily58)).
 
 ## Projets Hardware & Audio {#projets}
 
 <div class="projets-grid">
 
 <a class="projet-card" href="/ambika">
-  <img src="/img/ambika-polivoks-front.webp" alt="Carte voix analogique Polivoks assemblée — Mutable Instruments Ambika" />
+  <img src="/img/ambika-polivoks-front.webp" alt="Carte voix Polivoks assemblée — Mutable Instruments Ambika" />
   <strong>Synthétiseur Hybride 6 Voix — Mutable Instruments Ambika</strong>
   <span>Assemblage <em>through-hole</em> des cartes voix à filtres analogiques, sourcing BOM, validation par carte de référence (<em>Golden Sample</em>).</span>
-  <span class="projet-statut">En cours — mise sous tension prévue en décembre 2026</span>
+  <span class="projet-statut">5 cartes voix assemblées — mise sous tension prévue en décembre 2026</span>
 </a>
 
 <a class="projet-card" href="/lily58">
